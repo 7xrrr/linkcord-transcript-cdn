@@ -1,0 +1,9 @@
+discord-offline-transcript
+Copyright 2026 LinkCord
+
+This product is based on the ideas and code of discord-html-transcripts
+(https://github.com/ItzDerock/discord-html-transcripts, Copyright ItzDerock)
+and its fork discord-html-transcripts-fix (Developer-Sven), licensed under
+the Apache License, Version 2.0 (see LICENSE). The renderer, the data format
+and the media handling were rewritten; parts of the message layout and the
+Discord markdown handling follow the original.
