@@ -11,7 +11,7 @@ The viewer for LinkCord's offline Discord transcripts, hosted for jsDelivr. Thes
 Pin to a tag and point a transcript at this folder:
 
 ```
-https://cdn.jsdelivr.net/gh/7xrrr/linkcord-transcript-cdn@v0.2.1/
+https://cdn.jsdelivr.net/gh/7xrrr/linkcord-transcript-cdn@v0.2.2/
 ```
 
 The files are obfuscated, so they don't match the transcript package's own Subresource Integrity hashes — generate transcripts with `integrity: false`, or host a build whose hashes you control.
